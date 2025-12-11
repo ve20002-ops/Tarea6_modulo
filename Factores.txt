@@ -1,0 +1,5 @@
+centimetro 0.01 
+pulgada 0.254
+pie 0.3048
+metro 1
+kilometro 1000
